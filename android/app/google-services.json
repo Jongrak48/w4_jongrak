@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "967577440801",
+    "project_id": "w4-23-jongrak",
+    "storage_bucket": "w4-23-jongrak.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:967577440801:android:a7b602f613dcbc6648c960",
+        "android_client_info": {
+          "package_name": "com.example.w4_jongrak"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9X3VSItLNeE9TrZgeNPC7oIjHUoc6N9M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
