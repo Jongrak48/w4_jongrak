@@ -77,7 +77,7 @@ class _MyHomePageState extends State<MyHomePage> {
       _nameCtrl.clear();
       _songTypeCtrl.clear(); //เคลียร์ช่องว่างหลังบันทึก
 
-    }catch(e){ //e แทนerrorเก็บค่าerrorไว้ที่e
+    }catch(e){ //e แทนerrorเก็บค่าerrorไว้ที่e e
       print("เกิดข้อผิดพลาด : $e");
 
     }
